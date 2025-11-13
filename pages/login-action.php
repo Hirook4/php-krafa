@@ -19,7 +19,7 @@ if ($result->num_rows > 0) {
         $_SESSION["usuario_nome"] = $user->usuario;
 
         /* Redireciona para pagina principal */
-        header("Location: index.php");
+        header("Location: ../index.php");
         exit;
     } else {
         echo "<script>alert('Senha incorreta!'); history.back();</script>";

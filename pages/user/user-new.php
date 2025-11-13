@@ -1,6 +1,6 @@
 <h1>Cadastrar Usuário</h1>
 
-<form action="?page=user-save" method="POST" onsubmit="return validarSenha()">
+<form action="?page=user-save" method="POST" onsubmit="return validar()">
     <input type="hidden" name="action" value="create">
 
     <div class="mb-3">
@@ -69,8 +69,8 @@
         }, 300);
     });
 
-    /* Verificações de Senha */
-    function validarSenha() {
+    /* Verificação Final*/
+    function validar() {
         const senha = document.getElementById('senha').value.trim();
         const confirmar = document.getElementById('confirmar_senha').value.trim();
         const erro_senha = document.getElementById('erro_senha');
